@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PotionSort - the offline bottle sorting puzzle</title>
-<meta name="description" content="PotionSort is an Android puzzle game: pour the liquids until every bottle holds a single colour. It works completely offline. Privacy policy, contact and authorized ad sellers.">
+<title>PotionSort | Offline color sorting puzzle</title>
+<meta name="description" content="Drag bottles to sort potions by color. Play offline on Android, build a daily streak and unlock new bottle shapes and backgrounds.">
+<link rel="icon" href="potion-sort.png">
 <link rel="canonical" href="https://aspiredroidstudios-glitch.github.io/potionsort/">
 <style>
   :root {
@@ -55,6 +56,15 @@
   .muted { color: var(--muted); }
   hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0 8px; }
   footer { color: var(--muted); font-size: 0.9rem; margin-top: 28px; }
+  header { display: flex; gap: 18px; align-items: center; }
+  header img { width: clamp(58px, 15vw, 92px); height: auto; border-radius: 24%; }
+  body { overflow-wrap: anywhere; background: linear-gradient(155deg, var(--accent-soft, var(--bg)), var(--bg) 55%); }
+  a { text-underline-offset: 3px; }
+  @media (max-width: 460px) {
+    body { padding: 12px; }
+    header { display: block; }
+    h1 { font-size: 1.65rem; }
+  }
   @media print {
     body { background: #fff; padding: 0; }
     main { border: 0; padding: 0; }
@@ -64,40 +74,34 @@
 <body>
 <main>
   <header>
-    <h1>PotionSort</h1>
-    <p class="tagline">Sort the potions. Clear the bottles.</p>
+    <img src="potion-sort.png" width="512" height="512" alt="">
+    <div>
+      <h1>PotionSort</h1>
+      <p class="tagline">One color per bottle. How few pours can you make?</p>
+    </div>
   </header>
 
-  <p>PotionSort is an Android puzzle game. You tap a bottle, then tap another one, and
-  the liquid pours over &ndash; until every bottle holds a single colour. Every level is
-  made by the game itself, so the puzzles never run out.</p>
-
-  <h2>What you get</h2>
+  <h2>How to play</h2>
+  <p>Drag one bottle onto another to pour. Aim for an empty bottle or one with
+  the same color on top. Leave yourself room for the next move. You win when
+  every filled bottle holds one color and the remaining bottles are empty.</p>
+  <h2>Play at your own pace</h2>
   <ul>
-    <li>Endless levels: the number of the level is the only thing that decides the board.</li>
-    <li>A daily streak that unlocks new bottle shapes and backgrounds.</li>
-    <li>Colour-blind mode, where every colour also gets its own shape.</li>
-    <li>It works completely offline &ndash; no account, no server, no login.</li>
+    <li>Play offline on Android, with no timer or sign-in.</li>
+    <li>Return to a saved puzzle or replay a solved level from the map.</li>
+    <li>Build a daily streak to unlock new bottle shapes and backgrounds.</li>
+    <li>Turn on color-blind mode to give each color its own symbol.</li>
   </ul>
-
-  <h2>Privacy</h2>
-  <p>There is no account and no login. Your progress, your streak and the running puzzle
-  stay on your device. The only data that leaves it comes from the ads, which Google
-  serves and which are labelled as sponsored.</p>
-  <p><a href="https://aspiredroidstudios-glitch.github.io/potionsort/privacy.html">Read the privacy policy</a></p>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:aspiredroidstudios@gmail.com">aspiredroidstudios@gmail.com</a></p>
-
-  <h2>Authorized ad sellers</h2>
-  <p>The ad sellers that are authorized to serve ads in the PotionSort app are listed in
-  the <a href="https://aspiredroidstudios-glitch.github.io/app-ads.txt">app-ads.txt</a>
-  file of this site.</p>
-
+  <h2>Ads and privacy</h2>
+  <p>The first session is ad-free. Later sessions can include a home screen banner,
+  an occasional ad between levels and optional videos for extra undos, an extra
+  bottle or a level skip. Ads and privacy checks use an internet connection.
+  The puzzles work offline.</p>
+  <p><a href="privacy.html">Read the PotionSort privacy policy</a></p>
   <hr>
   <footer>
-    <p>PotionSort is an independent app. It is not affiliated with, endorsed by or
-    sponsored by any other app or company.</p>
+    <p>Support from Aspire Droid Studios<br><a href="mailto:aspiredroidstudios@gmail.com">aspiredroidstudios@gmail.com</a></p>
+    <a href="/app-ads.txt">Authorized ad sellers</a>
   </footer>
 </main>
 </body>
