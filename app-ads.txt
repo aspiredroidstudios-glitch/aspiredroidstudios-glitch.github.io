@@ -1,14 +1,1 @@
-# app-ads.txt - the authorized ad sellers of the AdMob account.
-#
-# This file has to be served from the ROOT of the developer website hostname
-# (https://aspiredroidstudios-glitch.github.io/app-ads.txt) and it has to answer
-# over http and https.
-#
-# The line below is the line of the AdMob account of the developer
-# (AdMob console -> Apps -> View all apps -> app-ads.txt). It is the same line
-# for every app of the account, so the PotionSort app and the FaceForward app
-# share it.
-#
-# The line is always the one from the console. An invented or outdated line is
-# a breach of the programme policy - it is never typed by hand.
 google.com, pub-8829223844720021, DIRECT, f08c47fec0942fa0
